@@ -1,3 +1,3 @@
 # Website backend
 
-SQLite DB for the guestbook, ntfy endpoint and a lastfm proxy
+SQLite DB for the guestbook and an ntfy endpoint
