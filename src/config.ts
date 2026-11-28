@@ -39,7 +39,7 @@ export const Config = {
     generalNotifications: GENERAL_NOTIFICATIONS,
   },
   cors: {
-    allowList: new Array("https://f1sh.cz"),
+    allowList: new Array("https://kabeyai.net"),
     enabled: CORS_ENABLED,
   },
   logging: {
