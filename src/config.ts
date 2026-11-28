@@ -28,19 +28,6 @@ export const Config = {
   userAgent: USER_AGENT,
   ratelimit: RATELIMIT,
   cacheMaxEntries: 256,
-  lastfm: {
-    upstream: "https://ws.audioscrobbler.com",
-    prefix: "/lastfm",
-    apiKey: LASTFM_API_KEY,
-    methods: [
-      "user.getrecenttracks",
-      "user.gettopartists",
-      "user.gettoptracks",
-      "user.gettopalbums",
-      "user.getinfo",
-      "artist.getinfo",
-    ],
-  },
   database: {
     backupsKept: 4,
     backupDir: DB_BACKUP_DIR,
