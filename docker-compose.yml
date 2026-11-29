@@ -1,7 +1,6 @@
 services:
   website-backend:
     image: ghcr.io/wirelessfish/website-backend:latest
-    networks: [website]
     container_name: website-backend
     init: true
     dns:
@@ -16,16 +15,7 @@ services:
       - NODE_ENV=production
     env_file:
       - .env
-  cloudflared:
-    image: cloudflare/cloudflared:latest
-    container_name: website-backend-tunnel
-    restart: unless-stopped
-    networks: [website]
-    command: tunnel run --url http://website-backend:6778
-    environment:
-      - TUNNEL_TOKEN=${TUNNEL_TOKEN}
-    depends_on:
-      - website-backend
 
 networks:
-  website:
+  default:
+    name: website-backend
